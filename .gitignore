@@ -1,0 +1,50 @@
+# dependencies
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# build artifacts
+.next/
+frontend/.next/
+out/
+frontend/out/
+dist/
+coverage/
+
+# logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# runtime data and generated index state
+backend/uploads/
+backend/workspace/
+backend/chroma/
+upload_demo_project/
+upload_demo_project.zip
+
+# local environment files (keep templates only)
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
